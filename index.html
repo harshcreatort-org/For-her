@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>A Little Something for Radha 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+  <div id="hearts-container"></div>
+
+  <main class="container">
+
+    <!-- Welcome screen -->
+    <section class="screen active" id="welcome">
+      <div class="top-label">A LITTLE SOMETHING FOR YOU</div>
+
+      <div class="flower">🌷</div>
+
+      <h1>Hey, Radha!</h1>
+
+      <p class="subtitle">
+        There's something I've wanted to tell you...
+      </p>
+
+      <button class="main-btn" onclick="showScreen('message')">
+        Open your little surprise <span>♡</span>
+      </button>
+
+      <p class="tiny-note">Made with a little courage & lots of thought.</p>
+    </section>
+
+    <!-- Confession screen -->
+    <section class="screen" id="message">
+      <div class="small-heart">♡</div>
+
+      <p class="eyebrow">SOMETHING FROM MY HEART</p>
+
+      <h2>So, here's the thing...</h2>
+
+      <div class="letter">
+        <p>Hey Radha,</p>
+
+        <p>
+          Pata nahi kaise bolun, but kaafi time se
+          ek baat kehna chahta tha.
+        </p>
+
+        <p>
+          Tumhari smile, tumhara way of being...
+          there's something genuinely special about you.
+        </p>
+
+        <p>
+          I don't know if you've ever noticed, but
+          tum mere liye thodi special ho.
+        </p>
+
+        <p>
+          And honestly, I think I have a little crush on you. 💗
+        </p>
+
+        <p>
+          No pressure, no expectations.
+          Bas socha ki jo feel karta hoon,
+          woh honestly bata doon.
+        </p>
+
+        <p class="signature">
+          — Someone who wanted you to know ♡
+        </p>
+      </div>
+
+      <button class="main-btn" onclick="showScreen('question')">
+        One last thing... <span>→</span>
+      </button>
+    </section>
+
+    <!-- Final question -->
+    <section class="screen" id="question">
+      <div class="big-heart">💗</div>
+
+      <p class="eyebrow">JUST ONE QUESTION</p>
+
+      <h2>So, Radha...</h2>
+
+      <p class="question-text">
+        Would you like to get to know me better? 
+        Maybe we could start with a simple conversation? 🌸
+      </p>
+
+      <div class="button-group">
+        <button class="yes-btn" onclick="showScreen('yes')">
+          I'd like that! 💗
+        </button>
+
+        <button class="no-btn" onclick="showScreen('no')">
+          I'd rather not
+        </button>
+      </div>
+
+      <p class="tiny-note">Whatever your answer, it's completely okay.</p>
+    </section>
+
+    <!-- Positive response -->
+    <section class="screen" id="yes">
+      <div class="celebration">🌸💗🌷</div>
+
+      <h1>That's wonderful!</h1>
+
+      <p class="subtitle">
+        Thank you for giving this a chance, Radha.
+        Let's take it one conversation at a time. 😊
+      </p>
+
+      <p class="ending">A new little beginning ♡</p>
+    </section>
+
+    <!-- Respectful response -->
+    <section class="screen" id="no">
+      <div class="flower">🌷</div>
+
+      <h1>Thank you, Radha.</h1>
+
+      <p class="subtitle">
+        Thank you for being honest.
+        I respect your feelings, and I genuinely wish you happiness.
+      </p>
+
+      <p class="ending">Take care. ♡</p>
+    </section>
+
+    <footer>MADE WITH ♡ & A LITTLE COURAGE</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
